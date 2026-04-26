@@ -1,0 +1,33 @@
+[0m12:12:25.747690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1067daf60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106e239b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106e23770>]}
+
+
+============================== 12:12:25.750031 | 98c9e380-2751-4686-b2af-00bbd39c2eaa ==============================
+[0m12:12:25.750031 [info ] [MainThread]: Running with dbt=1.11.7
+[0m12:12:25.750281 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'debug': 'False', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_format': 'default', 'fail_fast': 'False', 'cache_selected_only': 'False', 'partial_parse': 'True', 'warn_error': 'None', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/riteshpahlani/.dbt', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'log_path': 'logs', 'indirect_selection': 'eager', 'introspect': 'True', 'invocation_command': 'dbt init', 'version_check': 'True'}
+[0m12:12:30.768059 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m12:12:30.779868 [info ] [MainThread]: 
+Your new dbt project "spotify_dbt_etl" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:12:30.780361 [info ] [MainThread]: Setting up your profile.
+[0m12:12:33.241141 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m12:12:33.241393 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m12:12:33.241508 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m12:14:26.040919 [info ] [MainThread]: Profile spotify_dbt_etl written to /Users/riteshpahlani/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:14:26.045895 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 120.32602, "process_in_blocks": "0", "process_kernel_time": 0.152179, "process_mem_max_rss": "168984576", "process_out_blocks": "0", "process_user_time": 0.760657}
+[0m12:14:26.047977 [debug] [MainThread]: Command `dbt init` succeeded at 12:14:26.047553 after 120.33 seconds
+[0m12:14:26.049331 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106e237d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1266961b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12654e1e0>]}
+[0m12:14:26.050047 [debug] [MainThread]: Flushing usage events
+[0m12:14:26.492733 [debug] [MainThread]: An error was encountered while trying to flush usage events
